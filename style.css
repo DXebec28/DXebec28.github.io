@@ -795,3 +795,54 @@ img {
 .nav-links a.active::after {
     width: 100%;
 }
+
+/* ==================== CONTACT INFORMATION ==================== */
+
+.contact-info {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius);
+
+    padding: 28px;
+    margin: 32px auto;
+
+    max-width: 600px;
+    text-align: left;
+
+    overflow-wrap: anywhere;
+}
+
+.contact-info p {
+    margin-bottom: 16px;
+    font-size: 16px;
+}
+
+.contact-info p:last-child {
+    margin-bottom: 0;
+}
+
+.contact-info strong {
+    color: var(--text-primary);
+}
+
+.contact-info a {
+    color: var(--accent);
+    transition: color var(--transition);
+}
+
+.contact-info a:hover {
+    color: var(--accent-hover);
+    text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+
+    .contact-info {
+        padding: 20px;
+    }
+
+    .contact-links .btn {
+        width: 100%;
+    }
+
+}
