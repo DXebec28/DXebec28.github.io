@@ -785,3 +785,13 @@ img {
     }
 
 }
+
+/* ==================== ACTIVE NAVIGATION ==================== */
+
+.nav-links a.active {
+    color: var(--accent);
+}
+
+.nav-links a.active::after {
+    width: 100%;
+}
