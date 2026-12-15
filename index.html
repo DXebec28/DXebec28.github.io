@@ -1,38 +1,366 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
+
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kai | Web Developer</title>
+
+    <meta name="description" content="Phyo Hein Kyaw (Kai) - Aspiring front-end web developer based in Japan. Explore my skills and web development projects.">
+
+    <meta name="author" content="Phyo Hein Kyaw">
+
+    <title>Phyo Hein Kyaw | Web Developer</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="script.js" defer></script>
 </head>
+
 <body>
 
-    <header>
-        <h1>Kai.</h1>
+    <!-- ==================== HEADER ==================== -->
 
-        <nav>
-            <a href="#home">Home</a>
-            <a href="#about">About</a>
-            <a href="#skills">Skills</a>
-            <a href="#projects">Projects</a>
-            <a href="#contact">Contact</a>
+    <header class="header">
+
+        <nav class="navbar" aria-label="Main navigation">
+
+            <a href="#home" class="logo">Kai<span>.</span></a>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
         </nav>
+
     </header>
 
+
     <main>
-        <section id="home">
-            <h2>Hi, I'm Kai.</h2>
-            <h3>Aspiring Web Developer</h3>
 
-            <p>I enjoy building websites and learning new technologies.</p>
+        <!-- ==================== HOME ==================== -->
 
-            <a href="#projects">View My Work</a>
+        <section id="home" class="hero">
+
+            <div class="hero-content">
+
+                <p class="hero-greeting">Hello, my name is</p>
+
+                <h1>Phyo Hein Kyaw<span>.</span></h1>
+
+                <h2>Front-End Developer in Training</h2>
+
+                <p class="hero-description">
+                    I'm Kai, an aspiring web developer based in Japan.
+                    I enjoy creating clean, responsive and user-friendly
+                    websites while continuously improving my technical skills.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="#projects" class="btn btn-primary">
+                        View My Work
+                    </a>
+
+                    <a href="#contact" class="btn btn-secondary">
+                        Contact Me
+                    </a>
+
+                </div>
+
+            </div>
+
         </section>
+
+
+        <!-- ==================== ABOUT ==================== -->
+
+        <section id="about" class="about section">
+
+            <h2 class="section-title">About Me</h2>
+
+            <div class="about-content">
+
+                <p>
+                    My name is Phyo Hein Kyaw, but I go by Kai.
+                    I'm an aspiring web developer currently based in Japan.
+                </p>
+
+                <p>
+                    I'm passionate about technology, problem-solving
+                    and building practical websites using HTML,
+                    CSS and JavaScript.
+                </p>
+
+                <p>
+                    I'm currently focusing on front-end development,
+                    responsive web design, website maintenance
+                    and content management.
+                </p>
+
+                <p>
+                    My goal is to become a professional web developer
+                    who creates reliable, accessible and meaningful
+                    digital experiences.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- ==================== SKILLS ==================== -->
+
+        <section id="skills" class="skills section">
+
+            <h2 class="section-title">Technical Skills</h2>
+
+            <p class="section-description">
+                Technologies and tools I'm currently working with.
+            </p>
+
+            <div class="skills-grid">
+
+                <article class="skill-card">
+                    <h3>HTML5</h3>
+                    <p>
+                        Semantic HTML, website structure,
+                        forms and accessibility fundamentals.
+                    </p>
+                </article>
+
+                <article class="skill-card">
+                    <h3>CSS3</h3>
+                    <p>
+                        Website styling, Flexbox, CSS Grid
+                        and responsive design.
+                    </p>
+                </article>
+
+                <article class="skill-card">
+                    <h3>JavaScript</h3>
+                    <p>
+                        Programming fundamentals, functions,
+                        arrays, objects and event handling.
+                    </p>
+                </article>
+
+                <article class="skill-card">
+                    <h3>DOM Manipulation</h3>
+                    <p>
+                        Updating website content and creating
+                        interactive user interfaces.
+                    </p>
+                </article>
+
+                <article class="skill-card">
+                    <h3>Git &amp; GitHub</h3>
+                    <p>
+                        Version control, repositories,
+                        commits and project management.
+                    </p>
+                </article>
+
+                <article class="skill-card">
+                    <h3>Website Maintenance</h3>
+                    <p>
+                        Practising content updates, image management
+                        and basic website troubleshooting.
+                    </p>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- ==================== PROJECTS ==================== -->
+
+        <section id="projects" class="projects section">
+
+            <h2 class="section-title">My Projects</h2>
+
+            <p class="section-description">
+                A collection of projects documenting my
+                web development journey.
+            </p>
+
+            <div class="projects-grid">
+
+                <!-- Project 01 -->
+
+                <article class="project-card">
+
+                    <p class="project-number">01</p>
+
+                    <h3>Le Café Website</h3>
+
+                    <p class="project-status">In Development</p>
+
+                    <p>
+                        A café website featuring menu items,
+                        product images and an order request form.
+                        Created to practise business website design
+                        and content organization.
+                    </p>
+
+                    <ul class="tech-stack">
+                        <li>HTML5</li>
+                        <li>CSS3</li>
+                    </ul>
+
+                    <div class="project-links">
+
+                        <a href="https://github.com/DXebec28/le-cafe"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            Source Code
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Project 02 -->
+
+                <article class="project-card">
+
+                    <p class="project-number">02</p>
+
+                    <h3>Personal Portfolio</h3>
+
+                    <p class="project-status">In Development</p>
+
+                    <p>
+                        My personal developer portfolio,
+                        designed to showcase my technical skills,
+                        projects and professional development.
+                    </p>
+
+                    <ul class="tech-stack">
+                        <li>HTML5</li>
+                        <li>CSS3</li>
+                        <li>JavaScript</li>
+                    </ul>
+
+                    <div class="project-links">
+
+                        <a href="https://github.com/DXebec28/DXebec28.github.io"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            Source Code
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Project 03 -->
+
+                <article class="project-card">
+
+                    <p class="project-number">03</p>
+
+                    <h3>Shopping Cart Application</h3>
+
+                    <p class="project-status">Coming Soon</p>
+
+                    <p>
+                        An interactive shopping cart application
+                        planned to include product selection,
+                        quantity management and automatic
+                        price calculations.
+                    </p>
+
+                    <ul class="tech-stack">
+                        <li>HTML5</li>
+                        <li>CSS3</li>
+                        <li>JavaScript</li>
+                    </ul>
+
+                </article>
+
+
+                <!-- Project 04 -->
+
+                <article class="project-card">
+
+                    <p class="project-number">04</p>
+
+                    <h3>Content Management Dashboard</h3>
+
+                    <p class="project-status">Coming Soon</p>
+
+                    <p>
+                        A website administration dashboard
+                        planned to demonstrate content editing,
+                        image management and website maintenance.
+                    </p>
+
+                    <ul class="tech-stack">
+                        <li>HTML5</li>
+                        <li>CSS3</li>
+                        <li>JavaScript</li>
+                    </ul>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- ==================== CONTACT ==================== -->
+
+        <section id="contact" class="contact section">
+
+            <h2 class="section-title">Get In Touch</h2>
+
+            <p>
+                I'm open to entry-level opportunities,
+                part-time web development work,
+                website maintenance projects and collaborations.
+            </p>
+
+            <p>
+                If you're interested in working together,
+                I'd love to connect.
+            </p>
+
+            <div class="contact-links">
+
+                <a href="https://github.com/DXebec28"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="btn btn-primary">
+                    GitHub Profile
+                </a>
+
+            </div>
+
+        </section>
+
     </main>
 
-    <footer>
-        <p>&copy; 2026 Kai. All rights reserved.</p>
+
+    <!-- ==================== FOOTER ==================== -->
+
+    <footer class="footer">
+
+        <p>Designed &amp; Built by Phyo Hein Kyaw (Kai).</p>
+
+        <p>&copy; 2026 Phyo Hein Kyaw. All rights reserved.</p>
+
+        <a href="#home" class="back-to-top">Back to Top &uarr;</a>
+
     </footer>
 
 </body>
+
 </html>
