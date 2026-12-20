@@ -846,3 +846,9 @@ img {
     }
 
 }
+
+@media (min-width: 1100px) {
+    .projects-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
